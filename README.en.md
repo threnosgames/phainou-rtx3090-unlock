@@ -19,7 +19,17 @@
 | Slot | PCIe 3.0 x16 |
 | Name | ᚠᚨᛁᚾᛟᚢ `phainou` |
 
-From the first line of the Seikilos song: *Ὅσον ζῇς, φαίνου*, "while you live, shine". **phainou** = "shine".
+## ᛟ Name meaning
+
+All three repositories take their names from the **Seikilos epitaph**. This tombstone was found in Aydın, near ancient Tralles. It carries the oldest complete surviving song with its musical notation (c. 1st century AD). The first line of the song is **Ὅσον ζῇς, φαίνου** (*hoson zēs, phainou*): "while you live, shine".
+
+| Repository | Word | Meaning | Contents |
+|---|---|---|---|
+| [seikilos-gpu-bench](https://github.com/threnosgames/seikilos-gpu-bench) | Seikilos | the man who had the stone inscribed | GPU measurement and evidence audit tools |
+| **phainou-rtx3090-unlock** ← | φαίνου · phainou | "shine" | RTX 3090, the stronger card |
+| [hoson-rtx3060-unlock](https://github.com/threnosgames/hoson-rtx3060-unlock) | ὅσον · hoson | "while, as long as" | RTX 3060 |
+
+The names describe a record: measured, written down, kept.
 
 ## ᚢ Tensor unlock
 
@@ -35,7 +45,7 @@ From the first line of the Seikilos song: *Ὅσον ζῇς, φαίνου*, "wh
 
 Both cards together (9 Dec 2026, v2.2.1): primary paths ×1.77–1.93, controls flat.
 
-⌬ Evidence JSON files and the audit tool: [seikilos](https://github.com/threnosgames/seikilos) (`fixtures/phainou/`).
+⌬ Evidence JSON files and the audit tool: [seikilos](https://github.com/threnosgames/seikilos-gpu-bench) (`fixtures/phainou/`).
 
 ### How
 
@@ -82,12 +92,12 @@ vs stock: −2.5 % FPS, −30 W, −5 °C. In game (GTA): ~190 W, 1785–1800 MH
 
 ## ᛗ Related repositories
 
-- [seikilos](https://github.com/threnosgames/seikilos): GEMM evidence auditor and shared tools
-- [ᚺᛟᛊᛟᚾ hoson](https://github.com/threnosgames/hoson): RTX 3060 node
+- [seikilos](https://github.com/threnosgames/seikilos-gpu-bench): GEMM evidence auditor and shared tools
+- [ᚺᛟᛊᛟᚾ hoson](https://github.com/threnosgames/hoson-rtx3060-unlock): RTX 3060 node
 
 ## § License
 
 MIT, see [LICENSE](LICENSE). nv-uefi-unlocker is a separate project (GPL-2.0) and is not in this repository.
 
 ---
-**Threnos Games** · ᚠᚨᛁᚾᛟᚢ · github.com/threnosgames/phainou
+**Threnos Games** · ᚠᚨᛁᚾᛟᚢ · github.com/threnosgames/phainou-rtx3090-unlock

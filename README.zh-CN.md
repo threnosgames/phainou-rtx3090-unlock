@@ -19,7 +19,17 @@
 | 插槽 | PCIe 3.0 x16 |
 | 名称 | ᚠᚨᛁᚾᛟᚢ `phainou` |
 
-取自塞基洛斯之歌的第一句：*Ὅσον ζῇς, φαίνου*，"活着的时候，就要闪耀"。**phainou** = "闪耀"。
+## ᛟ 名称含义
+
+三个仓库的名称都来自**塞基洛斯墓志铭**。这块墓碑发现于土耳其艾登（古城特拉勒斯附近），上面刻有现存最古老的完整歌曲及其乐谱（约公元 1 世纪）。歌曲第一句是 **Ὅσον ζῇς, φαίνου**（*hoson zēs, phainou*）："活着的时候，就要闪耀"。
+
+| 仓库 | 词语 | 含义 | 内容 |
+|---|---|---|---|
+| [seikilos-gpu-bench](https://github.com/threnosgames/seikilos-gpu-bench) | Seikilos | 立碑刻歌之人的名字 | GPU 测量与证据审计工具 |
+| **phainou-rtx3090-unlock** ← | φαίνου · phainou | "闪耀" | RTX 3090，性能更强的显卡 |
+| [hoson-rtx3060-unlock](https://github.com/threnosgames/hoson-rtx3060-unlock) | ὅσον · hoson | "只要……的时候；在……期间" | RTX 3060 |
+
+这些名称代表一种记录：测量、写下、留存。
 
 ## ᚢ Tensor 解锁
 
@@ -35,7 +45,7 @@
 
 双卡同时解锁（2026 年 12 月 9 日，v2.2.1）：主要路径 ×1.77–1.93，对照路径持平。
 
-⌬ 证据 JSON 文件与审核工具：[seikilos](https://github.com/threnosgames/seikilos)（`fixtures/phainou/`）。
+⌬ 证据 JSON 文件与审核工具：[seikilos](https://github.com/threnosgames/seikilos-gpu-bench)（`fixtures/phainou/`）。
 
 ### 实施步骤
 
@@ -82,12 +92,12 @@
 
 ## ᛗ 相关仓库
 
-- [seikilos](https://github.com/threnosgames/seikilos)：GEMM 证据审核工具与共用工具
-- [ᚺᛟᛊᛟᚾ hoson](https://github.com/threnosgames/hoson)：RTX 3060 节点
+- [seikilos](https://github.com/threnosgames/seikilos-gpu-bench)：GEMM 证据审核工具与共用工具
+- [ᚺᛟᛊᛟᚾ hoson](https://github.com/threnosgames/hoson-rtx3060-unlock)：RTX 3060 节点
 
 ## § 许可证
 
 MIT，见 [LICENSE](LICENSE)。nv-uefi-unlocker 是独立项目（GPL-2.0），不在本仓库中。
 
 ---
-**Threnos Games** · ᚠᚨᛁᚾᛟᚢ · github.com/threnosgames/phainou
+**Threnos Games** · ᚠᚨᛁᚾᛟᚢ · github.com/threnosgames/phainou-rtx3090-unlock

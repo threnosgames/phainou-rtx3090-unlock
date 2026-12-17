@@ -19,7 +19,17 @@
 | Слот | PCIe 3.0 x16 |
 | Название | ᚠᚨᛁᚾᛟᚢ `phainou` |
 
-Из первой строки песни Сейкила: *Ὅσον ζῇς, φαίνου*, «пока живёшь, сияй». **phainou** = «сияй».
+## ᛟ Значение названий
+
+Все три репозитория названы по **эпитафии Сейкила**. Это надгробие найдено в Айдыне, рядом с древними Траллами. На нём записана самая древняя полностью сохранившаяся песня вместе с нотами (около I века н. э.). Первая строка песни — **Ὅσον ζῇς, φαίνου** (*hoson zēs, phainou*): «пока живёшь, сияй».
+
+| Репозиторий | Слово | Значение | Содержание |
+|---|---|---|---|
+| [seikilos-gpu-bench](https://github.com/threnosgames/seikilos-gpu-bench) | Seikilos | имя человека, заказавшего надпись | инструменты измерения GPU и проверки доказательств |
+| **phainou-rtx3090-unlock** ← | φαίνου · phainou | «сияй» | RTX 3090, более мощная карта |
+| [hoson-rtx3060-unlock](https://github.com/threnosgames/hoson-rtx3060-unlock) | ὅσον · hoson | «пока, в течение» | RTX 3060 |
+
+Названия описывают запись: измерено, записано, сохранено.
 
 ## ᚢ Разблокировка Tensor
 
@@ -35,7 +45,7 @@
 
 Обе карты вместе (9 декабря 2026 г., v2.2.1): основные пути ×1,77–1,93, контрольные без изменений.
 
-⌬ JSON-файлы доказательств и инструмент аудита: [seikilos](https://github.com/threnosgames/seikilos) (`fixtures/phainou/`).
+⌬ JSON-файлы доказательств и инструмент аудита: [seikilos](https://github.com/threnosgames/seikilos-gpu-bench) (`fixtures/phainou/`).
 
 ### Как это делается
 
@@ -82,12 +92,12 @@
 
 ## ᛗ Связанные репозитории
 
-- [seikilos](https://github.com/threnosgames/seikilos): аудитор доказательств GEMM и общие инструменты
-- [ᚺᛟᛊᛟᚾ hoson](https://github.com/threnosgames/hoson): узел RTX 3060
+- [seikilos](https://github.com/threnosgames/seikilos-gpu-bench): аудитор доказательств GEMM и общие инструменты
+- [ᚺᛟᛊᛟᚾ hoson](https://github.com/threnosgames/hoson-rtx3060-unlock): узел RTX 3060
 
 ## § Лицензия
 
 MIT, см. [LICENSE](LICENSE). nv-uefi-unlocker — отдельный проект (GPL-2.0), его нет в этом репозитории.
 
 ---
-**Threnos Games** · ᚠᚨᛁᚾᛟᚢ · github.com/threnosgames/phainou
+**Threnos Games** · ᚠᚨᛁᚾᛟᚢ · github.com/threnosgames/phainou-rtx3090-unlock
