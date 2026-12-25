@@ -10,6 +10,39 @@
 
 **ᛚ Language:** [Türkçe](README.md) · English (this page) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md)
 
+## ⌗ Motherboard differences · B360 / B760
+
+The method in this repository has been tried on two motherboards. The program is the same, the official nv-uefi-unlocker v2.2.1; the board settings and slot speed differ. The older sections below are the B360 record and are unchanged.
+
+|  | ASUS TUF B360-PRO GAMING | MSI PRO B760-P WIFI DDR4 (MS-7D98, BIOS 1.G0) |
+|---|---|---|
+| Secure Boot | already off | was on, turned off in BIOS |
+| Slot | PCIe 3.0 x16 | PCIe 4.0 x16 |
+| Boot menu | F8 → USB | F11 → USB |
+| Confirmation | Space or Enter within 30 seconds | same |
+| PC → card transfer | 13.1 GB/s | 22.9–24.6 GB/s |
+| Result | unlocked (section below) | unlocked (25 Dec 2026) |
+
+### B760 measurement (25 Dec 2026)
+
+| Path | Role | Locked | Unlocked | Ratio |
+|---|---|---:|---:|---:|
+| fp16_fp32acc | primary | 70.06 | 115.56 | ×1.65 |
+| bf16_fp32acc | primary | 69.27 | 131.89 | ×1.90 |
+| tf32 | primary | 35.67 | 65.80 | ×1.84 |
+| fp16_fp16acc | ⟁ control | 130.27 | 130.74 | ×1.00 |
+| fp32 | ⟁ control | 24.88 | 24.98 | ×1.00 |
+
+✓ `seikilos compare` verdict: **discriminative: YES**. Same card, driver (610.88), script and protocol: cuBLAS GEMM, 4096³, 10 warm-up + 100 measured iterations, median TFLOPS. The iteration count differs from the older B360 run, so do not compare the ratios of the two tables one to one.
+
+- Turning Secure Boot off was not enough: after a normal boot both cards were still locked.
+- With no key pressed for 30 seconds at the confirmation screen, the program went on to Windows without writing anything; the cards stayed locked.
+- The RTX 3090 and the RTX 3060 were unlocked together in the same USB boot (2 attempted, 0 skipped).
+- The undervolt profile has not been measured again on this board. Behaviour after sleep has not been tested either.
+- Before turning Secure Boot off, check your BitLocker recovery key and any games that require Secure Boot.
+
+⌬ Raw evidence: [`measurements/board-msi-b760/locked.json`](measurements/board-msi-b760/locked.json), [`measurements/board-msi-b760/unlocked.json`](measurements/board-msi-b760/unlocked.json)
+
 ## ᛊ Identity
 
 | | |
